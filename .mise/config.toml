@@ -1,4 +1,6 @@
 [tools]
+node = "24.21.0"
+pnpm = "11.27.1"
 opentofu = "1.12.6"
 terragrunt = "1.1.6"
 
